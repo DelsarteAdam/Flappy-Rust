@@ -1,0 +1,16 @@
+[package]
+name = "bevy_training"
+version = "0.1.0"
+edition = "2024"
+
+
+
+[dependencies]
+bevy = "0.16.1"
+rand = "0.9.2"
+
+
+[profile.dev.package."*"]
+opt-level = 3
+
+
